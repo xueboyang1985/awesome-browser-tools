@@ -53,6 +53,7 @@ A curated list of browser-based tools that process data locally — no upload, n
 - [Markdown Editor](https://xueboyang1985.github.io/markdown-editor/) — Split-pane with live GFM preview.
 - [Case Converter](https://xueboyang1985.github.io/case-converter/) — UPPER, lower, Title, camelCase, snake_case, kebab-case.
 - [Word Counter](https://xueboyang1985.github.io/word-counter/) — Words, characters, sentences, paragraphs, reading time.
+- [Text Tool Shed](https://texttoolshed.com/) — Count words, compare drafts, and clean or sort text locally in the browser.
 - [Color Picker](https://xueboyang1985.github.io/color-picker/) — HEX/RGB/HSL with EyeDropper API support.
 
 ## Security & Crypto
