@@ -76,6 +76,7 @@ A curated list of browser-based tools that process data locally — no upload, n
 ## Bundles
 
 - [24 Free Browser Tools Bundle](https://xueboyang1985.github.io/free-browser-tools/) — All tools above in one collection. PRO Bundle $19.99 lifetime for all 24 tools.
+- [Device Tool Shed](https://devicetoolshed.com/) — Free browser tests for keyboards, webcams, microphones, monitors and gamepads.
 
 ## Contributing
 
