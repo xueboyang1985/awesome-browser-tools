@@ -60,6 +60,7 @@ A curated list of browser-based tools that process data locally — no upload, n
 - [Password Generator](https://xueboyang1985.github.io/password-generator/) — crypto.getRandomValues, adjustable length and character sets.
 - [QR Code Generator](https://xueboyang1985.github.io/qr-code-generator/) — URLs, WiFi, email, SMS, vCard. PNG download.
 - [Random Generator](https://xueboyang1985.github.io/random-generator/) — Numbers, coins, dice, list picker, shuffle. crypto.getRandomValues.
+- [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) — Read a QR code from a saved screenshot and inspect the decoded text before opening a link.
 
 ## Converters
 
