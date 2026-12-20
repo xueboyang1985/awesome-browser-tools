@@ -66,6 +66,7 @@ A curated list of browser-based tools that process data locally — no upload, n
 - [WhatsApp Chat Formatter](https://xueboyang1985.github.io/whatsapp-chat-formatter/) — Parse WhatsApp exports to Markdown/HTML/CSV/JSON.
 - [Subtitle Converter](https://xueboyang1985.github.io/subtitle-converter/) — SRT ↔ VTT ↔ ASS. Text extraction.
 - [Kindle Highlights Exporter](https://xueboyang1985.github.io/kindle-exporter/) — Parse My Clippings.txt to Markdown/CSV. Groups by book.
+- [PitchShiftLab](https://pitchshiftlab.com/) — Free browser-local WASM pitch (±12 st, 432 Hz), key, and BPM studio with local WAV/MP3 export and zero uploads.
 
 ## Design & Drawing
 
